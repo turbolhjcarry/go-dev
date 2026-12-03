@@ -1,4 +1,4 @@
-# MyGoProject — 短链服务
+# 短链服务
 
 基于 Go + Gin + SQLite 的短链服务 REST API：创建短链、302 跳转、访问统计、链接管理。
 
